@@ -76,6 +76,7 @@ from .emit import (
     plot_emit,
     read_emit,
     read_emit_l2w,
+    show_emit_l2w_spectrum,
     viz_emit,
 )
 from .enmap import enmap_to_image, extract_enmap, read_enmap
@@ -243,6 +244,7 @@ __all__ = [
     "read_desis",
     "read_emit",
     "read_emit_l2w",
+    "show_emit_l2w_spectrum",
     "read_enmap",
     "read_neon",
     "read_pace",
