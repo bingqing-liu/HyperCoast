@@ -94,7 +94,8 @@ class VAE(LightningModule):
 
     def forward(self, x):
         mu, log_var = self.encode(x)
-        z = self.reparameterize(mu, log_var)
+        # Match EMIT and PACE: use the latent mean at inference time.
+        z = self.reparameterize(mu, log_var) if self.training else mu
         pred_y = self.decode(z)
         return {"pred_y": pred_y, "mu": mu, "log_var": log_var}
 

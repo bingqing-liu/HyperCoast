@@ -247,3 +247,28 @@ def test_eval_singletons_do_not_activate_dummy_experts_or_advance_rng():
     torch.testing.assert_close(prediction, torch.tensor([[5.0]]))
     assert [expert.calls for expert in model.experts] == [1, 0, 1]
     assert torch.equal(torch.get_rng_state(), rng_before)
+
+
+def test_msi_vae_uses_latent_mean_only_at_inference():
+    torch = pytest.importorskip("torch")
+    from hypercoast._msi_inference.moe_model import VAE
+
+    model = VAE(3, 1, 2, [4], [4], use_dropout=True)
+    x = torch.ones((3, 3))
+
+    def fake_sample(mu, log_var):
+        return mu + 10
+
+    model.reparameterize = fake_sample
+    model.eval()
+    with torch.no_grad():
+        output = model(x)
+        assert torch.equal(output["pred_y"], model.decode(output["mu"]))
+
+    model.train()
+    # Turn off dropout here to isolate training-time latent sampling.
+    for module in model.modules():
+        if isinstance(module, torch.nn.Dropout):
+            module.eval()
+    output = model(x)
+    assert torch.equal(output["pred_y"], model.decode(output["mu"] + 10))
