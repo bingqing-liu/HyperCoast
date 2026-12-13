@@ -1,0 +1,80 @@
+{
+  "anymap-ts": {
+    "releases": {
+      "0.18.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "65840eabb956eaa69ebf6469c24fc2eb",
+            "sha256": "b71612edf08b17ad836f07b536bf7d2e44ce1db2a6dc4eeb46c6043a61dc7cdc"
+          },
+          "downloads": -1,
+          "filename": "anymap_ts-0.18.0-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "65840eabb956eaa69ebf6469c24fc2eb",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.10",
+          "size": 14889675,
+          "upload_time": "2026-12-13T20:47:26.194322Z",
+          "upload_time_iso_8601": "2026-12-13T20:47:26.194322Z",
+          "url": "./anymap_ts-0.18.0-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "hypercoast": {
+    "releases": {
+      "0.29.0": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "850d95a5ac1dee457d965db24a04c5e2",
+            "sha256": "6a509e5fa736564f2b6f0165b5fffc7039d7b9291b38b2b7840d3492f9a37c5e"
+          },
+          "downloads": -1,
+          "filename": "hypercoast-0.29.0-py3-none-any.whl",
+          "has_sig": false,
+          "md5_digest": "850d95a5ac1dee457d965db24a04c5e2",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.11",
+          "size": 311012,
+          "upload_time": "2026-12-13T20:47:21.482279Z",
+          "upload_time_iso_8601": "2026-12-13T20:47:21.482279Z",
+          "url": "./hypercoast-0.29.0-py3-none-any.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  },
+  "terrio": {
+    "releases": {
+      "0.13.1": [
+        {
+          "comment_text": "",
+          "digests": {
+            "md5": "c46ae9c984c85ecd6d935fa3a4a6a291",
+            "sha256": "ac2c7d202a8c12490df9f5d3a5212d1cb4515614200c385ba4a9e350f2559c06"
+          },
+          "downloads": -1,
+          "filename": "terrio-0.13.1-cp310-abi3-pyemscripten_2025_0_wasm32.whl",
+          "has_sig": false,
+          "md5_digest": "c46ae9c984c85ecd6d935fa3a4a6a291",
+          "packagetype": "bdist_wheel",
+          "python_version": "py3",
+          "requires_python": ">=3.10",
+          "size": 17771028,
+          "upload_time": "2026-12-13T20:47:23.725300Z",
+          "upload_time_iso_8601": "2026-12-13T20:47:23.725300Z",
+          "url": "./terrio-0.13.1-cp310-abi3-pyemscripten_2025_0_wasm32.whl",
+          "yanked": false,
+          "yanked_reason": null
+        }
+      ]
+    }
+  }
+}
