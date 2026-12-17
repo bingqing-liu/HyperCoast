@@ -37,7 +37,7 @@ from .pace_water_quality import (
     predict_pace_tss,
     predict_pace_water_quality,
 )
-from .pair_previews import plot_emit_s2_pair_previews
+from .pair_previews import plot_emit_s2_pair_previews, plot_s2_planetscope_pair_previews
 from .pair_rgb import plot_emit_s2_rgb
 from .pair_search import search_emit_s2_pairs
 from .planetscope import download_planetscope_sr, unpack_planetscope_sr
